@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">SUKE_TECH monogram mark</title>
+  <rect x="8" y="8" width="224" height="224" rx="28" fill="#080808" stroke="#555555" stroke-width="2"/>
+  <path d="M52 68H188M52 120H188M52 172H188" stroke="#333333" stroke-width="2"/>
+  <path d="M76 82H164L100 120H164L76 158" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
