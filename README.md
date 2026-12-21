@@ -25,11 +25,11 @@
 <h3 align="center"><code>02</code>&nbsp; SELECTED WORK</h3>
 
 <p align="center">
-  <a href="https://github.com/suketech-dev/agentcode-studio"><img src="./card-agentcode-studio.svg" width="480" alt="agentcode-studio" /></a>
-  <a href="https://github.com/suketech-dev/ai-agent-team"><img src="./card-ai-agent-team.svg" width="480" alt="ai-agent-team" /></a>
-  <a href="https://github.com/suketech-dev/litecode"><img src="./card-litecode.svg" width="480" alt="litecode" /></a>
-  <a href="https://github.com/suketech-dev/server-manager"><img src="./card-server-manager.svg" width="480" alt="server-manager" /></a>
-  <a href="https://github.com/suketech-dev/Tamagotchi"><img src="./card-Tamagotchi.svg" width="480" alt="Tamagotchi" /></a>
+  <a href="https://github.com/suketech-dev/agentcode-studio"><img src="./card-agentcode-studio.svg" width="49%" alt="agentcode-studio" /></a>
+  <a href="https://github.com/suketech-dev/ai-agent-team"><img src="./card-ai-agent-team.svg" width="49%" alt="ai-agent-team" /></a>
+  <a href="https://github.com/suketech-dev/litecode"><img src="./card-litecode.svg" width="49%" alt="litecode" /></a>
+  <a href="https://github.com/suketech-dev/server-manager"><img src="./card-server-manager.svg" width="49%" alt="server-manager" /></a>
+  <a href="https://github.com/suketech-dev/Tamagotchi"><img src="./card-Tamagotchi.svg" width="49%" alt="Tamagotchi" /></a>
 </p>
 
 <p align="center">
