@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="16" viewBox="0 0 880 16" fill="none">
-  <line x1="60" y1="8" x2="820" y2="8" stroke="#252525" stroke-width="1"/>
-  <path d="M435 8 H445 M440 3 V13" stroke="#737373" stroke-width="1.2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16"><defs><linearGradient id="d" x1="0" x2="1200" gradientUnits="userSpaceOnUse"><stop stop-color="#888" stop-opacity="0"/><stop offset=".5" stop-color="#888"/><stop offset="1" stop-color="#888" stop-opacity="0"/></linearGradient></defs><rect y="7.5" width="1200" height="1" fill="url(#d)"/></svg>
