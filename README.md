@@ -1,96 +1,53 @@
-<p align="center">
-  <img src="./header.svg" alt="SUKE TECH" width="100%" />
+<p align="left">
+  <img src="./header.svg" alt="SUKE_TECH — Workspace" width="100%" />
 </p>
 
-<p align="center">
+<p align="left">
   <a href="mailto:poppy.nanoi@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-050505?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-poppy.nanoi%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8&labelColor=0B0F14" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=suketech-dev&label=VIEWS&color=d71921&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<br/>
-
-<h3 align="center"><code>01</code>&nbsp; ABOUT</h3>
-
-<p align="center">
-  I'm <strong>SUKE_TECH</strong>, a developer from Thailand.<br/>
-  I work across full-stack web apps, AI coding tools, self-hosted utilities, and mobile PWAs.<br/>
-  Minimal design, zero bloat, things that actually run.
-</p>
-
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
-
-<h3 align="center"><code>02</code>&nbsp; SELECTED WORK</h3>
-
-<p align="center">
-  <a href="https://github.com/suketech-dev/agentcode-studio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=suketech-dev&repo=agentcode-studio&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&icon_color=d71921&border_radius=10" alt="agentcode-studio" />
+  <a href="https://github.com/suketech-dev?tab=repositories">
+    <img src="https://img.shields.io/badge/Repos-suketech--dev-0F172A?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=0B0F14" alt="Repositories" />
   </a>
-  <a href="https://github.com/suketech-dev/ai-agent-team">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=suketech-dev&repo=ai-agent-team&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&icon_color=d71921&border_radius=10" alt="ai-agent-team" />
-  </a>
-  <a href="https://github.com/suketech-dev/litecode">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=suketech-dev&repo=litecode&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&icon_color=d71921&border_radius=10" alt="litecode" />
-  </a>
-  <a href="https://github.com/suketech-dev/server-manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=suketech-dev&repo=server-manager&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&icon_color=d71921&border_radius=10" alt="server-manager" />
-  </a>
-  <a href="https://github.com/suketech-dev/Tamagotchi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=suketech-dev&repo=Tamagotchi&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&icon_color=d71921&border_radius=10" alt="Tamagotchi" />
-  </a>
-  <a href="https://github.com/suketech-dev/COF_ERP">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=suketech-dev&repo=COF_ERP&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&icon_color=d71921&border_radius=10" alt="COF_ERP" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=suketech-dev&label=Views&color=0969DA&labelColor=0B0F14&style=flat-square" alt="Profile Views" />
 </p>
 
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
+I build **local-first developer tools**, **AI-assisted coding environments**, and **lightweight web/mobile apps** engineered to stay fast on modest hardware and free-tier infrastructure.
+
+<img src="./divider.svg" width="100%" alt="" />
+
+### Selected Builds
+
+| Project | Stack | Overview |
+| :--- | :--- | :--- |
+| **[agentcode-studio](https://github.com/suketech-dev/agentcode-studio)** | `React 19` `FastAPI` `SQLite` | Local-first AI coding workspace powered by Gemini with live preview, multi-file tabs, split diff, and safe command execution. |
+| **[ai-agent-team](https://github.com/suketech-dev/ai-agent-team)** | `TypeScript` `Gemini` `Vite` | Review-first multi-agent coding studio (`Architect → Builder → Reviewer/QA`) with multi-project switcher and atomic rollback. |
+| **[litecode](https://github.com/suketech-dev/litecode)** | `HTML` `Python stdlib` | Minimal zero-dependency local Web IDE packed as a single HTML file with a lightweight Python server. |
+| **[server-manager](https://github.com/suketech-dev/server-manager)** | `Python` `SQLite WAL` `Caddy` | Alpine Server Studio — zero-dependency console for managing Alpine Linux, OpenRC services, and HTTPS routes. |
+| **[Tamagotchi](https://github.com/suketech-dev/Tamagotchi)** | `Capacitor 8` `PWA` `Tailwind` | Retro Pokémon Tamagotchi pocket console with Offline SW, Instant OTA updates, and a rich evolution system. |
+| **[COF_ERP](https://github.com/suketech-dev/COF_ERP)** | `Next.js` `Drizzle` `Supabase` | Mobile-first internal ERP for coffee farm & roastery operations covering plots, lots, stock, and CAPEX/OPEX costing. |
+
+<img src="./divider.svg" width="100%" alt="" />
+
+### Toolbox
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend & Mobile** | [https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8] [https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8] [https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=E2E8F0] [https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8] [https://img.shields.io/badge/Capacitor-0F172A?style=flat-square&logo=capacitor&logoColor=38BDF8] |
+| **Backend & Storage** | [https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8] [https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=10B981] [https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8] [https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8] [https://img.shields.io/badge/Drizzle-0F172A?style=flat-square&logo=drizzle&logoColor=10B981] |
+| **Infra & Workflow** | [https://img.shields.io/badge/Alpine_Linux-0F172A?style=flat-square&logo=alpinelinux&logoColor=38BDF8] [https://img.shields.io/badge/Caddy-0F172A?style=flat-square&logo=caddy&logoColor=10B981] [https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=E2E8F0] [https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=E2E8F0] |
+
+<img src="./divider.svg" width="100%" alt="" />
+
+### Activity
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=suketech-dev&show_icons=true&hide_rank=true&bg_color=0B0F14&border_color=243041&title_color=F8FAFC&text_color=94A3B8&icon_color=38BDF8&border_radius=12" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suketech-dev&layout=compact&bg_color=0B0F14&border_color=243041&title_color=F8FAFC&text_color=94A3B8&border_radius=12" height="150" alt="Top Languages" />
 </p>
 
-<h3 align="center"><code>03</code>&nbsp; STACK</h3>
+<img src="./divider.svg" width="100%" alt="" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TYPESCRIPT-050505?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/REACT-050505?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/NEXT.JS-050505?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PYTHON-050505?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FASTAPI-050505?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <br/>
-  <img src="https://img.shields.io/badge/SQLITE-050505?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/TAILWIND-050505?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/CAPACITOR-050505?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
-  <img src="https://img.shields.io/badge/ALPINE_LINUX-050505?style=for-the-badge&logo=alpinelinux&logoColor=white" alt="Alpine Linux" />
-  <img src="https://img.shields.io/badge/ACTIONS-050505?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
-
-<h3 align="center"><code>04</code>&nbsp; LANGUAGES</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suketech-dev&layout=compact&bg_color=050505&border_color=1c1c1c&title_color=ffffff&text_color=a1a1aa&border_radius=10" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
-
-<h3 align="center"><code>05</code>&nbsp; CONTACT</h3>
-
-<p align="center">
-  Open to collaborations and new projects.<br/>
-  Reach out via <a href="mailto:poppy.nanoi@gmail.com">email</a>.
-</p>
-
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-  <sub>Made with &lt;3</sub>
+<p align="left">
+  <sub>Open to collaboration on lightweight dev tools and local-first software — <a href="mailto:poppy.nanoi@gmail.com">poppy.nanoi@gmail.com</a></sub>
 </p>
