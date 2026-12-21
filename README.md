@@ -10,7 +10,7 @@
 
 <br/>
 
-<h3 align="center">ABOUT</h3>
+<h3 align="center"><code>01</code>&nbsp; ABOUT</h3>
 
 <p align="center">
   I'm <strong>SUKE_TECH</strong>, a developer from Thailand.<br/>
@@ -22,21 +22,21 @@
   <img src="./divider.svg" width="100%" alt="" />
 </p>
 
-<h3 align="center">SELECTED WORK</h3>
+<h3 align="center"><code>02</code>&nbsp; SELECTED WORK</h3>
 
 <p align="center">
-  <a href="https://github.com/suketech-dev/agentcode-studio"><img src="./card-agentcode-studio.svg" width="49%" alt="agentcode-studio" /></a>
-  <a href="https://github.com/suketech-dev/ai-agent-team"><img src="./card-ai-agent-team.svg" width="49%" alt="ai-agent-team" /></a>
-  <a href="https://github.com/suketech-dev/litecode"><img src="./card-litecode.svg" width="49%" alt="litecode" /></a>
-  <a href="https://github.com/suketech-dev/server-manager"><img src="./card-server-manager.svg" width="49%" alt="server-manager" /></a>
-  <a href="https://github.com/suketech-dev/Tamagotchi"><img src="./card-Tamagotchi.svg" width="49%" alt="Tamagotchi" /></a>
+  <a href="https://github.com/suketech-dev/agentcode-studio"><img src="./card-agentcode-studio.svg" width="480" alt="agentcode-studio" /></a>
+  <a href="https://github.com/suketech-dev/ai-agent-team"><img src="./card-ai-agent-team.svg" width="480" alt="ai-agent-team" /></a>
+  <a href="https://github.com/suketech-dev/litecode"><img src="./card-litecode.svg" width="480" alt="litecode" /></a>
+  <a href="https://github.com/suketech-dev/server-manager"><img src="./card-server-manager.svg" width="480" alt="server-manager" /></a>
+  <a href="https://github.com/suketech-dev/Tamagotchi"><img src="./card-Tamagotchi.svg" width="480" alt="Tamagotchi" /></a>
 </p>
 
 <p align="center">
   <img src="./divider.svg" width="100%" alt="" />
 </p>
 
-<h3 align="center">STACK</h3>
+<h3 align="center"><code>03</code>&nbsp; STACK</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TYPESCRIPT-111111?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
@@ -61,7 +61,17 @@
   <img src="./divider.svg" width="100%" alt="" />
 </p>
 
-<h3 align="center">CONTACT</h3>
+<h3 align="center"><code>04</code>&nbsp; LANGUAGES</h3>
+
+<p align="center">
+  <img src="./languages.svg" width="480" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="./divider.svg" width="100%" alt="" />
+</p>
+
+<h3 align="center"><code>05</code>&nbsp; CONTACT</h3>
 
 <p align="center">
   Open to collaborations and new projects.<br/>
