@@ -1,30 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8C9096"/>
-      <stop offset="55%" stop-color="#D4D6DA"/>
-      <stop offset="100%" stop-color="#F4F4F5"/>
-    </linearGradient>
-    <linearGradient id="mtnFar" x1="0" y1="120" x2="0" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#27272A"/>
-      <stop offset="100%" stop-color="#09090B"/>
-    </linearGradient>
-    <linearGradient id="mtnMid" x1="0" y1="140" x2="0" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#18181B"/>
-      <stop offset="100%" stop-color="#050505"/>
-    </linearGradient>
-    <linearGradient id="river" x1="440" y1="176" x2="440" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A1A1AA" stop-opacity="0.7"/>
-      <stop offset="40%" stop-color="#E4E4E7"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
-    </linearGradient>
+    <radialGradient id="bottomGlow" cx="50%" cy="108%" r="58%" fx="50%" fy="108%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#737373" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#262626" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="vercelGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#252525" stroke-width="0.9"/>
+      <path d="M 0 -4 L 0 4 M -4 0 L 4 0" fill="none" stroke="#525252" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fadeMask">
+      <rect width="1200" height="360" fill="url(#gridFade)"/>
+    </mask>
   </defs>
-  <rect width="880" height="250" fill="url(#sky)"/>
-  <text x="440" y="76" text-anchor="middle" fill="#18181B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="500" letter-spacing="1.2">Welcome to SUKE_TECH's GitHub</text>
-  <text x="440" y="106" text-anchor="middle" fill="#27272A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="500" letter-spacing="2">&lt;/&gt;</text>
-  <path d="M0 172 C75 136 145 128 230 156 C300 178 355 162 425 144 C495 126 565 148 640 164 C720 180 795 158 880 142 L880 250 L0 250 Z" fill="url(#mtnFar)"/>
-  <path d="M0 162 C65 148 135 168 220 190 C310 212 370 198 440 184 C520 168 610 198 705 182 C780 170 835 154 880 160 L880 250 L0 250 Z" fill="url(#mtnMid)"/>
-  <path d="M0 198 C95 178 190 192 290 214 C350 226 390 232 425 250 L0 250 Z" fill="#050505"/>
-  <path d="M880 192 C785 176 690 194 590 216 C525 230 485 236 458 250 L880 250 Z" fill="#050505"/>
-  <path d="M446 184 C478 190 502 196 484 203 C462 211 408 214 418 223 C428 232 476 238 456 250 L402 250 C414 238 380 230 398 219 C414 209 462 204 456 196 C452 191 436 188 446 184 Z" fill="url(#river)"/>
+  <rect width="1200" height="360" fill="#050505"/>
+  <rect width="1200" height="360" fill="url(#centerGlow)"/>
+  <g mask="url(#fadeMask)">
+    <rect width="1200" height="360" fill="url(#vercelGrid)"/>
+  </g>
+  <rect width="1200" height="360" fill="url(#bottomGlow)"/>
+  <g fill="#D4D4D8">
+    <circle cx="140" cy="42" r="1.2" opacity="0.45"/><circle cx="290" cy="28" r="0.9" opacity="0.35"/>
+    <circle cx="480" cy="52" r="1" opacity="0.3"/><circle cx="710" cy="34" r="1.1" opacity="0.4"/>
+    <circle cx="910" cy="48" r="1.2" opacity="0.45"/><circle cx="1060" cy="76" r="1" opacity="0.35"/>
+    <circle cx="92" cy="128" r="0.9" opacity="0.3"/><circle cx="1114" cy="144" r="1.1" opacity="0.38"/>
+    <circle cx="195" cy="264" r="0.8" opacity="0.25"/><circle cx="1015" cy="248" r="0.9" opacity="0.3"/>
+  </g>
+  <text x="600" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="60" font-weight="500" letter-spacing="2"><tspan fill="#737373">&gt; </tspan><tspan fill="#FFFFFF">~/suketech-dev</tspan></text>
+  <text x="600" y="236" text-anchor="middle" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="4">LOCAL-FIRST  ·  AI WORKSPACES  ·  ZERO BLOAT</text>
+  <rect x="0.5" y="0.5" width="1199" height="359" stroke="#252525" stroke-width="1"/>
 </svg>
