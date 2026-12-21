@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/suketech-dev?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
   <a href="mailto:poppy.nanoi@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111111?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
-  <a href="https://github.com/suketech-dev/Tamagotchi"><img src="https://img.shields.io/badge/TAMAGOTCHI-FFFFFF?style=flat-square&logo=vercel&logoColor=050505" alt="Tamagotchi Live" /></a>
+  <a href="https://github.com/suketech-dev/Tamagotchi"><img src="https://img.shields.io/badge/TAMAGOTCHI-252525?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Tamagotchi Live" /></a>
   <img src="https://komarev.com/ghpvc/?username=suketech-dev&label=VIEWS&color=252525&labelColor=111111&style=flat-square" alt="Profile Views" />
 </p>
 
@@ -56,10 +56,10 @@ I build **lightweight, local-first web apps**, **AI coding workspaces**, **self-
 ### Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=suketech-dev&show_icons=true&bg_color=050505&border_color=252525&title_color=FFFFFF&text_color=A3A3A3&icon_color=FFFFFF&ring_color=FFFFFF&border_radius=6" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=suketech-dev&show_icons=true&bg_color=050505&border_color=252525&title_color=FFFFFF&text_color=A3A3A3&icon_color=FFFFFF&ring_color=FFFFFF&border_radius=6" height="160" alt="GitHub Stats" />&nbsp;&nbsp;
   <img src="https://streak-stats.demolab.com/?user=suketech-dev&background=050505&border=252525&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=737373&stroke=252525&border_radius=6" height="160" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suketech-dev&layout=compact&bg_color=050505&border_color=252525&title_color=FFFFFF&text_color=A3A3A3&border_radius=6" width="420" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suketech-dev&layout=compact&bg_color=050505&border_color=252525&title_color=FFFFFF&text_color=A3A3A3&border_radius=6" height="160" alt="Top Languages" />
 </p>
