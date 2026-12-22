@@ -30,6 +30,7 @@
   <a href="https://github.com/suketech-dev/litecode"><img src="./card-litecode.svg" width="49%" alt="litecode" /></a>
   <a href="https://github.com/suketech-dev/server-manager"><img src="./card-server-manager.svg" width="49%" alt="server-manager" /></a>
   <a href="https://github.com/suketech-dev/Tamagotchi"><img src="./card-Tamagotchi.svg" width="49%" alt="Tamagotchi" /></a>
+  <a href="https://github.com/suketech-dev/pocket-router"><img src="./card-pocket-router.svg" width="49%" alt="pocket-router" /></a>
 </p>
 
 <p align="center">
